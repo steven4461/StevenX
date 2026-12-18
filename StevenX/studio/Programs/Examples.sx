@@ -1,0 +1,75 @@
+PROGRAM Examples
+
+# Variables and values
+LET name BE "Steven"
+LET age BE 12
+LET height BE 1.5
+LET active BE TRUE
+
+DISPLAY "Name: " + name
+DISPLAY age
+DISPLAY TYPE_OF(height)
+
+# Change an existing variable
+SET age TO age + 1
+DISPLAY age
+
+# Arithmetic and comparisons
+LET total BE (10 + 5) * 2
+DISPLAY total
+DISPLAY age IS GREATER THAN 10
+
+# Conditional blocks
+IF age >= 13 THEN
+    DISPLAY "Teenager"
+ELSE
+    DISPLAY "Not quite a teenager"
+END IF
+
+# Repeat a fixed number of times
+REPEAT 3 TIMES
+    DISPLAY "Repeated!"
+END REPEAT
+
+# While loop
+LET counter BE 1
+WHILE counter <= 3 DO
+    DISPLAY counter
+    SET counter TO counter + 1
+END WHILE
+
+# Lists
+LET colors BE ["red", "green", "blue"]
+DISPLAY LENGTH(colors)
+DISPLAY colors[0]
+
+# Input
+# ASK "What is your name? " AND STORE IN visitor
+# DISPLAY "Hello, " + visitor
+
+# Functions
+FUNCTION GREET WITH person
+    DISPLAY "Hello, " + person
+END FUNCTION
+
+CALL GREET WITH name
+
+FUNCTION ADD WITH first, second
+    RETURN first + second
+END FUNCTION
+
+LET answer BE ADD(7, 8)
+DISPLAY answer
+
+# Standard libraries
+IMPORT MATH
+DISPLAY MATH.SQUARE_ROOT(144)
+DISPLAY MATH.PI
+
+IMPORT RANDOM
+DISPLAY RANDOM.NUMBER(1, 100)
+
+IMPORT TEXT
+DISPLAY TEXT.UPPER("hello steven x")
+
+END PROGRAM
