@@ -1,0 +1,26 @@
+PROGRAM ImageDemo
+
+# Import the new graphics library.
+IMPORT IMAGE
+
+# Create a 900 by 1200 pixel canvas with a warm cream background.
+LET page BE IMAGE.NEW(900, 1200, "#fffaf1")
+
+# Draw a border and a title.
+LET draw_result_9 BE page.RECT(35, 35, 830, 1130, "none", "#9a6339", 5, 24)
+LET draw_result_10 BE page.TEXT(450, 125, "MY FIRST STEVEN X IMAGE", 42, "#633b25", "serif", "middle", "bold")
+LET draw_result_11 BE page.LINE(100, 165, 800, 165, "#c99a6a", 4)
+
+# Add a simple cake illustration.
+LET draw_result_14 BE page.RECT(260, 570, 380, 260, "#d9a66b", "#75451f", 5, 24)
+LET draw_result_15 BE page.RECT(260, 545, 380, 65, "#b66a35", "#75451f", 4, 18)
+LET draw_result_16 BE page.CIRCLE(350, 530, 18, "#fff0d2")
+LET draw_result_17 BE page.CIRCLE(450, 515, 18, "#fff0d2")
+LET draw_result_18 BE page.CIRCLE(550, 530, 18, "#fff0d2")
+LET draw_result_19 BE page.TEXT(450, 920, "Created with the IMAGE library", 28, "#633b25", "sans-serif", "middle")
+
+# Save a scalable vector image.
+LET saved_file BE page.SAVE_SVG("Output/StevenX_ImageDemo.svg")
+DISPLAY "Image saved to: " + saved_file
+
+END PROGRAM
