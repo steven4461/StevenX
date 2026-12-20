@@ -1,0 +1,8 @@
+test_game_import_reports_optional_dependency (test_v4.V4Tests.test_game_import_reports_optional_dependency) ... ok
+test_hello (test_v4.V4Tests.test_hello) ... ok
+test_image_external_library (test_v4.V4Tests.test_image_external_library) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.004s
+
+OK

@@ -1,0 +1,16 @@
+Steven X 4.0.0 release verification
+
+Verified in the build environment:
+- Python source compilation completed successfully.
+- 10 automated interpreter/library tests passed.
+- CLI version command passed.
+- Hello World example ran successfully.
+- IMAGE example generated an SVG successfully.
+- GAME example produced the expected actionable missing-Pygame message.
+- ZIP archive integrity was verified after packaging.
+
+Not verified in this environment:
+- Native Windows GUI interaction (this build environment is not Windows).
+- Actual Pygame window rendering, keyboard/mouse behavior, image loading, and audio playback on a Windows desktop.
+
+Before calling this a fully certified Windows release, run the Windows GUI and Pygame checklist in BUILD_AND_RELEASE.md on the target PC.

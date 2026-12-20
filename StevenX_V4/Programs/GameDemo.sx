@@ -1,0 +1,12 @@
+PROGRAM GameDemo
+IMPORT GAME
+LET window BE GAME.NEW(800, 500, "My First Steven X Game", "#18202d", 60)
+WHILE window.RUNNING() DO
+    window.CLEAR("#18202d")
+    window.TEXT(24, 28, "Hello from Steven X GAME!", 34, "#ffffff")
+    window.CIRCLE(400, 260, 70, "#5ac8fa")
+    window.TEXT(24, 460, "Close the window to quit.", 22, "#b9c7d8")
+    window.UPDATE()
+END WHILE
+window.CLOSE()
+END PROGRAM
