@@ -1,0 +1,9 @@
+PROGRAM ImageDemo
+IMPORT IMAGE
+LET picture BE IMAGE.NEW(600, 400, "#fffaf1")
+picture.RECT(20, 20, 560, 360, "none", "#333333", 4, 16)
+picture.CIRCLE(300, 170, 65, "#e9a15b", "#663311", 4)
+picture.TEXT(300, 300, "Hello, Steven X!", 32, "#222222", "sans-serif", "middle", "bold")
+LET output BE picture.SAVE_SVG("Output/StevenX_ImageDemo.svg")
+DISPLAY "Saved SVG to: " + output
+END PROGRAM
